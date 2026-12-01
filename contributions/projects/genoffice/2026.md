@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Reading position after saving · #3033](https://github.com/genspark-ai/genoffice/pull/3033)**<br>I removed the forced scroll to the caret when a manual save reloads a document. The regression tests also checked that the selection and formatting were preserved. |
 | **Merged** | **[Hyperlink frame and document location · #2982](https://github.com/genspark-ai/genoffice/pull/2982)**<br>I preserved imported hyperlink attributes through nearby text edits, including the editor save path and distinct adjacent links. Real DOCX round trips and editor regressions pass; native Word was not tested. |
 | **Merged** | **[Literal dollars in lists and shapes · #2979](https://github.com/genspark-ai/genoffice/pull/2979)**<br>I kept dollar sequences literal when saving numbering labels and the first text in shapes without body properties. Synthetic package and text-generation regressions verify exact text on reopen. |
 | **Merged** | **[Picture links in nested header parts · #2978](https://github.com/genspark-ai/genoffice/pull/2978)**<br>I resolved picture relationships beside nested header and footer parts so external target edits retain the embedded image. Real package regressions verify links, PNG bytes and untouched content. |
