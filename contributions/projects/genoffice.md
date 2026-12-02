@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Default save directory fallback · #3046](https://github.com/genspark-ai/genoffice/pull/3046)**<br>I kept a configured save folder usable when Electron cannot resolve Documents. If the app needs a default folder and that lookup fails, it tries the GenOffice folder under the home directory. |
 | **Merged** | **[Reading position after saving · #3033](https://github.com/genspark-ai/genoffice/pull/3033)**<br>I removed the forced scroll to the caret when a manual save reloads a document. The regression tests also checked that the selection and formatting were preserved. |
 | **Merged** | **[Hyperlink frame and document location · #2982](https://github.com/genspark-ai/genoffice/pull/2982)**<br>I preserved imported hyperlink attributes through nearby text edits, including the editor save path and distinct adjacent links. Real DOCX round trips and editor regressions pass; native Word was not tested. |
 | **Merged** | **[Literal dollars in lists and shapes · #2979](https://github.com/genspark-ai/genoffice/pull/2979)**<br>I kept dollar sequences literal when saving numbering labels and the first text in shapes without body properties. Synthetic package and text-generation regressions verify exact text on reopen. |
