@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Tracked-deleted field instructions · #3070](https://github.com/genspark-ai/genoffice/pull/3070)**<br>I preserved deleted cross-reference, index, citation, and contents field instructions when saving an edited DOCX paragraph. Round-trip tests cover the four field types and the exact XML of an untouched paragraph. |
 | **Merged** | **[Default save directory fallback · #3046](https://github.com/genspark-ai/genoffice/pull/3046)**<br>I kept a configured save folder usable when Electron cannot resolve Documents. If the app needs a default folder and that lookup fails, it tries the GenOffice folder under the home directory. |
 | **Merged** | **[Reading position after saving · #3033](https://github.com/genspark-ai/genoffice/pull/3033)**<br>I removed the forced scroll to the caret when a manual save reloads a document. The regression tests also checked that the selection and formatting were preserved. |
 | **Merged** | **[Hyperlink frame and document location · #2982](https://github.com/genspark-ai/genoffice/pull/2982)**<br>I preserved imported hyperlink attributes through nearby text edits, including the editor save path and distinct adjacent links. Real DOCX round trips and editor regressions pass; native Word was not tested. |
