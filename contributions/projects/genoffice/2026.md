@@ -4,6 +4,8 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Tracked deletions inside field results · #3097](https://github.com/genspark-ai/genoffice/pull/3097)**<br>I fixed DOCX revision handling so accepting changes removes deleted text inside field results and rejecting changes restores it. Synthetic DOCX regressions cover both outcomes. |
+| **Merged** | **[Markdown link shortcuts · #3062](https://github.com/genspark-ai/genoffice/pull/3062)**<br>I restored Ctrl-click and Cmd-click for external links in the Markdown editor. Browser tests also cover leaving the document open on a plain click. |
 | **Merged** | **[Tracked-deleted field instructions · #3070](https://github.com/genspark-ai/genoffice/pull/3070)**<br>I preserved deleted cross-reference, index, citation, and contents field instructions when saving an edited DOCX paragraph. Round-trip tests cover the four field types and the exact XML of an untouched paragraph. |
 | **Merged** | **[Default save directory fallback · #3046](https://github.com/genspark-ai/genoffice/pull/3046)**<br>I kept a configured save folder usable when Electron cannot resolve Documents. If the app needs a default folder and that lookup fails, it tries the GenOffice folder under the home directory. |
 | **Merged** | **[Reading position after saving · #3033](https://github.com/genspark-ai/genoffice/pull/3033)**<br>I removed the forced scroll to the caret when a manual save reloads a document. The regression tests also checked that the selection and formatting were preserved. |
