@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_on": "2026-11-06",
+  "checked_on": "2026-12-07",
   "profiles": {
     "kaggle": "https://www.kaggle.com/xover2022",
     "dev": "https://dev.to/widechaos",
@@ -945,6 +945,32 @@
       "artwork_link": "https://dev.to/widechaos",
       "verified_on": "2026-11-06",
       "kind": "challenge completion"
+    },
+    {
+      "platform": "DEV",
+      "name": "4 Week Writing Streak",
+      "displayed": true,
+      "image_url": "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/badge/badge_image/11/Writing_Streak_Badges-02.png",
+      "credential_url": "https://dev.to/widechaos",
+      "display_group": "community",
+      "display_alt": "DEV · 4 Week Writing Streak",
+      "artwork_link": "https://dev.to/widechaos",
+      "verified_on": "2026-12-07",
+      "kind": "writing streak",
+      "verification_source": "Official owner public DEV profile badge-11 and badge modal; official PNG checked 2026-12-07. Issuance date not exposed."
+    },
+    {
+      "platform": "DEV",
+      "name": "8 Week Writing Streak",
+      "displayed": true,
+      "image_url": "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/badge/badge_image/12/Writing_Streak_Badges-03.png",
+      "credential_url": "https://dev.to/widechaos",
+      "display_group": "community",
+      "display_alt": "DEV · 8 Week Writing Streak",
+      "artwork_link": "https://dev.to/widechaos",
+      "verified_on": "2026-12-07",
+      "kind": "writing streak",
+      "verification_source": "Official owner public DEV profile badge-12 and badge modal; official PNG checked 2026-12-07. Issuance date not exposed."
     }
   ],
   "policy": "Keep existing curated selection. Add newly earned official badges after verification; never infer awards from submissions.",
