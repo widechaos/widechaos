@@ -413,13 +413,6 @@
     },
     {
       "status": "Under review",
-      "url": "https://github.com/OpenWhispr/openwhispr/pull/3049",
-      "number": "3049",
-      "live_pr": true,
-      "sort_date": "2026-11-01T22:52:13Z"
-    },
-    {
-      "status": "Under review",
       "url": "https://github.com/OpenWhispr/openwhispr/pull/2751",
       "number": "2751",
       "live_pr": true,
@@ -431,6 +424,13 @@
       "number": "2629",
       "live_pr": true,
       "sort_date": "2026-10-12T19:01:54Z"
+    },
+    {
+      "status": "Closed · unmerged",
+      "url": "https://github.com/OpenWhispr/openwhispr/pull/3049",
+      "number": "3049",
+      "live_pr": true,
+      "sort_date": "2026-12-08T12:42:06Z"
     }
   ],
   "PeonPing/peon-ping": [
