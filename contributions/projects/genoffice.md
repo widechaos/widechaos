@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Renderer cleanup on window close · #3126](https://github.com/genspark-ai/genoffice/pull/3126)**<br>I fixed GenOffice so closing a window destroys its tab renderers and any renderer preloaded for the next tab. Regression tests cover both. |
 | **Merged** | **[Tracked deletions inside field results · #3097](https://github.com/genspark-ai/genoffice/pull/3097)**<br>I fixed DOCX revision handling so accepting changes removes deleted text inside field results and rejecting changes restores it. Synthetic DOCX regressions cover both outcomes. |
 | **Merged** | **[Markdown link shortcuts · #3062](https://github.com/genspark-ai/genoffice/pull/3062)**<br>I restored Ctrl-click and Cmd-click for external links in the Markdown editor. Browser tests also cover leaving the document open on a plain click. |
 | **Merged** | **[Tracked-deleted field instructions · #3070](https://github.com/genspark-ai/genoffice/pull/3070)**<br>I preserved deleted cross-reference, index, citation, and contents field instructions when saving an edited DOCX paragraph. Round-trip tests cover the four field types and the exact XML of an untouched paragraph. |
