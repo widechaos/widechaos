@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Cell references in Function Arguments · #3137](https://github.com/genspark-ai/genoffice/pull/3137)**<br>I fixed range picking from the formula bar’s fx dialog. A grid click now fills the argument, and confirming writes the formula back to the original cell. |
 | **Merged** | **[Renderer cleanup on window close · #3126](https://github.com/genspark-ai/genoffice/pull/3126)**<br>I fixed GenOffice so closing a window destroys its tab renderers and any renderer preloaded for the next tab. Regression tests cover both. |
 | **Merged** | **[Tracked deletions inside field results · #3097](https://github.com/genspark-ai/genoffice/pull/3097)**<br>I fixed DOCX revision handling so accepting changes removes deleted text inside field results and rejecting changes restores it. Synthetic DOCX regressions cover both outcomes. |
 | **Merged** | **[Markdown link shortcuts · #3062](https://github.com/genspark-ai/genoffice/pull/3062)**<br>I restored Ctrl-click and Cmd-click for external links in the Markdown editor. Browser tests also cover leaving the document open on a plain click. |
@@ -15,6 +16,5 @@
 | **Merged** | **[Picture links in nested header parts · #2978](https://github.com/genspark-ai/genoffice/pull/2978)**<br>I resolved picture relationships beside nested header and footer parts so external target edits retain the embedded image. Real package regressions verify links, PNG bytes and untouched content. |
 | **Merged** | **[Pictures with empty relationship roots · #2976](https://github.com/genspark-ai/genoffice/pull/2976)**<br>I expanded self-closing empty relationship roots before appending header or footer picture targets. Real package round trips verify image relationships and reopening while preserving untouched parts. |
 | **Merged** | **[Fast wheel zoom gesture context · #2923](https://github.com/genspark-ai/genoffice/pull/2923)**<br>I moved fast fixed-notch recognition into the shared classifier and removed the Docs-only bypass so varying Ctrl/Cmd swipe tails stay suppressed. Synthetic regressions cover Docs, Sheets and Slides; native input hardware was not tested. |
-| **Merged** | **[Comments on PDF text markups · #2896](https://github.com/genspark-ai/genoffice/pull/2896)**<br>I exposed saved comments on Highlight, Underline, Squiggly and StrikeOut annotations and preserved their original identity through replies, edits, deletion and save/reopen. Real PDF-byte regressions verify the four supported types; no native Preview or Acrobat session was tested. |
 
 [All 2026 contributions and scope notes](genoffice/2026.md)
