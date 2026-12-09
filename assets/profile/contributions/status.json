@@ -138,6 +138,13 @@
   "genspark-ai/genoffice": [
     {
       "status": "Merged",
+      "url": "https://github.com/genspark-ai/genoffice/pull/3137",
+      "number": "3137",
+      "live_pr": true,
+      "sort_date": "2026-12-09T06:18:14Z"
+    },
+    {
+      "status": "Merged",
       "url": "https://github.com/genspark-ai/genoffice/pull/3126",
       "number": "3126",
       "live_pr": true,
@@ -212,13 +219,6 @@
       "number": "2976",
       "live_pr": true,
       "sort_date": "2026-11-25T06:49:33Z"
-    },
-    {
-      "status": "Merged",
-      "url": "https://github.com/genspark-ai/genoffice/pull/2896",
-      "number": "2896",
-      "live_pr": true,
-      "sort_date": "2026-11-24T09:06:54Z"
     }
   ],
   "encode/httpx": [
