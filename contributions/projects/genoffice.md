@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Dismiss the Sheets selection prompt · #3149](https://github.com/genspark-ai/genoffice/pull/3149)**<br>I added a close button to the Ask AI prompt beside a selection so the fill handle can be used without reselecting the cells. |
 | **Merged** | **[Cell references in Function Arguments · #3137](https://github.com/genspark-ai/genoffice/pull/3137)**<br>I fixed range picking from the formula bar’s fx dialog. A grid click now fills the argument, and confirming writes the formula back to the original cell. |
 | **Merged** | **[Renderer cleanup on window close · #3126](https://github.com/genspark-ai/genoffice/pull/3126)**<br>I fixed GenOffice so closing a window destroys its tab renderers and any renderer preloaded for the next tab. Regression tests cover both. |
 | **Merged** | **[Tracked deletions inside field results · #3097](https://github.com/genspark-ai/genoffice/pull/3097)**<br>I fixed DOCX revision handling so accepting changes removes deleted text inside field results and rejecting changes restores it. Synthetic DOCX regressions cover both outcomes. |
@@ -15,6 +16,5 @@
 | **Merged** | **[Literal dollars in lists and shapes · #2979](https://github.com/genspark-ai/genoffice/pull/2979)**<br>I kept dollar sequences literal when saving numbering labels and the first text in shapes without body properties. Synthetic package and text-generation regressions verify exact text on reopen. |
 | **Merged** | **[Picture links in nested header parts · #2978](https://github.com/genspark-ai/genoffice/pull/2978)**<br>I resolved picture relationships beside nested header and footer parts so external target edits retain the embedded image. Real package regressions verify links, PNG bytes and untouched content. |
 | **Merged** | **[Pictures with empty relationship roots · #2976](https://github.com/genspark-ai/genoffice/pull/2976)**<br>I expanded self-closing empty relationship roots before appending header or footer picture targets. Real package round trips verify image relationships and reopening while preserving untouched parts. |
-| **Merged** | **[Fast wheel zoom gesture context · #2923](https://github.com/genspark-ai/genoffice/pull/2923)**<br>I moved fast fixed-notch recognition into the shared classifier and removed the Docs-only bypass so varying Ctrl/Cmd swipe tails stay suppressed. Synthetic regressions cover Docs, Sheets and Slides; native input hardware was not tested. |
 
 [All 2026 contributions and scope notes](genoffice/2026.md)
