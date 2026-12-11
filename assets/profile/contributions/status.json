@@ -2,17 +2,17 @@
   "google/adk-python": [
     {
       "status": "Under review",
-      "url": "https://github.com/google/adk-python/pull/7738",
-      "number": "7738",
-      "live_pr": true,
-      "sort_date": "2026-10-26T09:04:11Z"
-    },
-    {
-      "status": "Under review",
       "url": "https://github.com/google/adk-python/pull/7670",
       "number": "7670",
       "live_pr": true,
       "sort_date": "2026-10-22T10:12:13Z"
+    },
+    {
+      "status": "Closed · unmerged",
+      "url": "https://github.com/google/adk-python/pull/7738",
+      "number": "7738",
+      "live_pr": true,
+      "sort_date": "2026-12-11T19:59:38Z"
     }
   ],
   "dateutil/dateutil": [
@@ -413,17 +413,24 @@
     },
     {
       "status": "Under review",
-      "url": "https://github.com/OpenWhispr/openwhispr/pull/2751",
-      "number": "2751",
-      "live_pr": true,
-      "sort_date": "2026-10-18T01:00:01Z"
-    },
-    {
-      "status": "Under review",
       "url": "https://github.com/OpenWhispr/openwhispr/pull/2629",
       "number": "2629",
       "live_pr": true,
       "sort_date": "2026-10-12T19:01:54Z"
+    },
+    {
+      "status": "Closed · unmerged",
+      "url": "https://github.com/OpenWhispr/openwhispr/pull/3192",
+      "number": "3192",
+      "live_pr": true,
+      "sort_date": "2026-12-11T21:41:16Z"
+    },
+    {
+      "status": "Closed · unmerged",
+      "url": "https://github.com/OpenWhispr/openwhispr/pull/2751",
+      "number": "2751",
+      "live_pr": true,
+      "sort_date": "2026-12-11T20:38:56Z"
     },
     {
       "status": "Closed · unmerged",
