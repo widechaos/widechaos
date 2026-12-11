@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Device switching across windows · #3995](https://github.com/EKKOLearnAI/ekko-studio/pull/3995)**<br>I fixed the source toolbar getting stuck on “Connecting” after a device opened in a new window or came into focus in an existing one. Mocked Electron tests cover both paths. |
 | **Merged** | **[Hermes MCP module compatibility · #3960](https://github.com/EKKOLearnAI/ekko-studio/pull/3960)**<br>I updated the Studio bridge to load the reorganized MCP modules in Hermes 0.23.6 while retaining support for the older module layout. Offline regressions cover both layouts, and GitHub CI passed. |
 | **Merged** | **[Broker startup from worker shells · #3915](https://github.com/EKKOLearnAI/ekko-studio/pull/3915)**<br>I isolated broker startup from inherited worker endpoints and identity while preserving custom broker configuration and explicitly pinned clients. Local socket/process regressions passed for my patch. Upstream added stale-worker recovery and Desktop/Python launch safeguards; I did not retest those additions or validate Windows and the real Hermes runtime. |
 | **Merged** | **[Responses reasoning effort · #3884](https://github.com/EKKOLearnAI/ekko-studio/pull/3884)**<br>I preserve request reasoning effort during Responses-to-Chat conversion when the route has no valid override. Explicit route settings, including none, still win. Converter and proxy regressions cover both streaming modes; a separate contributor reported deployment verification on 0.8.29. |
@@ -14,8 +15,6 @@
 | **Under review** | **[Device-manager exit · #3732](https://github.com/EKKOLearnAI/ekko-studio/pull/3732)**<br>I added a localized Close action and Escape dismissal to the native device manager. Headless checks cover the close path; macOS fullscreen and Spaces behavior remains unverified. |
 | **Merged** | **[Empty STT proxy results · #3753](https://github.com/EKKOLearnAI/ekko-studio/pull/3753)**<br>I kept successful empty OpenAI-compatible transcripts from becoming proxy errors, while retaining upstream and malformed-response failures. Real HTTP route tests use synthetic audio bytes and a mock upstream; voice configuration sync is unchanged. |
 | **Merged** | **[Consolidated chat system instructions · #3728](https://github.com/EKKOLearnAI/ekko-studio/pull/3728)**<br>I consolidated system instructions at the OpenAI chat request boundary, preserving instruction order and tool constraints for strict compatible backends. |
-| **Merged** | **[Indexed pending Person deliveries · #3723](https://github.com/EKKOLearnAI/ekko-studio/pull/3723)**<br>I added a guarded origin-session index and aligned the pending-delivery query to avoid repeated scans while tolerating malformed legacy JSON. |
-
 | **Under review** | **[Named-profile model picker · #3343](https://github.com/EKKOLearnAI/ekko-studio/pull/3343)**<br>Show inherited root OAuth providers in named-profile model pickers without copying or refreshing credentials. |
 
 [All 2026 contributions and scope notes](ekko-studio/2026.md)

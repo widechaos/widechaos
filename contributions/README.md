@@ -9,7 +9,7 @@ One row per project. Open a project for its contribution details.
 
 | Project & focus | Contribution status |
 | :--- | :--- |
-| **[Ekko Studio](projects/ekko-studio.md)**<br>Realtime voice, streamed tool calls and Hermes MCP compatibility | **Merged** · [#3960](https://github.com/EKKOLearnAI/ekko-studio/pull/3960), [#3915](https://github.com/EKKOLearnAI/ekko-studio/pull/3915), [#3753](https://github.com/EKKOLearnAI/ekko-studio/pull/3753) |
+| **[Ekko Studio](projects/ekko-studio.md)**<br>Desktop device switching, realtime voice and Hermes MCP compatibility | **Merged** · [#3995](https://github.com/EKKOLearnAI/ekko-studio/pull/3995), [#3960](https://github.com/EKKOLearnAI/ekko-studio/pull/3960), [#3915](https://github.com/EKKOLearnAI/ekko-studio/pull/3915) |
 | **[OpenWhispr](projects/openwhispr.md)**<br>Voice dictation, notes and startup diagnostics | **Merged** · [#3411](https://github.com/OpenWhispr/openwhispr/pull/3411), [#3008](https://github.com/OpenWhispr/openwhispr/pull/3008), [#2700](https://github.com/OpenWhispr/openwhispr/pull/2700) |
 | **[GenOffice](projects/genoffice.md)**<br>Document fidelity, spreadsheet editing, and desktop lifecycle fixes | **Merged** · [#3149](https://github.com/genspark-ai/genoffice/pull/3149), [#3137](https://github.com/genspark-ai/genoffice/pull/3137), [#3126](https://github.com/genspark-ai/genoffice/pull/3126) |
 | **[Ralph](projects/ralph.md)**<br>Regression tests, script cleanup and sandbox uploads | **Merged** · [#377](https://github.com/frankbria/ralph-claude-code/pull/377), [#390](https://github.com/frankbria/ralph-claude-code/pull/390), [#380](https://github.com/frankbria/ralph-claude-code/pull/380) |
