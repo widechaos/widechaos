@@ -482,6 +482,13 @@
   "frankbria/ralph-claude-code": [
     {
       "status": "Merged",
+      "url": "https://github.com/frankbria/ralph-claude-code/pull/457",
+      "number": "457",
+      "live_pr": true,
+      "sort_date": "2026-12-13T05:41:12Z"
+    },
+    {
+      "status": "Merged",
       "url": "https://github.com/frankbria/ralph-claude-code/pull/377",
       "number": "377",
       "live_pr": true,
