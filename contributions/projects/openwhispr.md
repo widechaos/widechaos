@@ -5,6 +5,7 @@
 | Status | Contribution |
 | :--- | :--- |
 | **Merged** | **[Screenshot command retries · #3762](https://github.com/OpenWhispr/openwhispr/pull/3762)**<br>I fixed dictation commands that were sent again without the screenshot after a timeout or rate limit. The maintainer extended the retry policy to selection editing and Cloud streaming and added provider-specific coverage. |
+| **Merged** | **[Cloud screenshot retry tests · #3790](https://github.com/OpenWhispr/openwhispr/pull/3790)**<br>I updated the Cloud fixture to assert one retry when the provider rejects image input and a single request when it returns a general server error. |
 | **Merged** | **[Anthropic empty-output retry · #3411](https://github.com/OpenWhispr/openwhispr/pull/3411)**<br>I preserved the error code that activates the existing one-time notes retry when Anthropic exhausts its output budget without text. Real macOS IPC and synthetic-response regressions pass; the full test suite was not completed. |
 | **Merged** | **[Anthropic cleanup token limit · #3008](https://github.com/OpenWhispr/openwhispr/pull/3008)**<br>I raised the default cleanup output limit while preserving explicit caps. The maintainer added request deadlines separately. Thinking behavior and real-model execution were outside my change. |
 | **Closed · unmerged** | **[GPU startup message · #3049](https://github.com/OpenWhispr/openwhispr/pull/3049)**<br>I proposed clearer startup text for the different GPU pack states. The maintainer kept the current banner. |
