@@ -357,6 +357,13 @@
   "OpenWhispr/openwhispr": [
     {
       "status": "Merged",
+      "url": "https://github.com/OpenWhispr/openwhispr/pull/3846",
+      "number": "3846",
+      "live_pr": true,
+      "sort_date": "2026-12-17T07:55:01Z"
+    },
+    {
+      "status": "Merged",
       "url": "https://github.com/OpenWhispr/openwhispr/pull/3790",
       "number": "3790",
       "live_pr": true,
