@@ -316,6 +316,15 @@
       "sort_date": "2026-10-31T06:24:40Z"
     }
   ],
+  "SWE-agent/mini-swe-agent": [
+    {
+      "status": "Merged",
+      "url": "https://github.com/SWE-agent/mini-swe-agent/pull/1115",
+      "number": "1115",
+      "live_pr": true,
+      "sort_date": "2026-12-18T18:25:38Z"
+    }
+  ],
   "Neywa-Labs/mlx-audio": [
     {
       "status": "Merged",
