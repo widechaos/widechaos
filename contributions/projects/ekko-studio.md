@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Keep Python bridge caches out of app resources · #4070](https://github.com/EKKOLearnAI/ekko-studio/pull/4070)**<br>I disabled bytecode cache writes at bridge startup so Python imports leave bundled app resources intact. Subprocess regression tests and GitHub CI passed. |
 | **Merged** | **[Hermes monitoring without a local install · #4033](https://github.com/EKKOLearnAI/ekko-studio/pull/4033)**<br>I made Studio show “Not installed” when Hermes is unavailable and preserve connection errors for installed bridges. Offline tests cover the profile status and performance endpoints. |
 | **Merged** | **[Device switching across windows · #3995](https://github.com/EKKOLearnAI/ekko-studio/pull/3995)**<br>I fixed the source toolbar getting stuck on “Connecting” after a device opened in a new window or came into focus in an existing one. Mocked Electron tests cover both paths. |
 | **Merged** | **[Hermes MCP module compatibility · #3960](https://github.com/EKKOLearnAI/ekko-studio/pull/3960)**<br>I updated the Studio bridge to load the reorganized MCP modules in Hermes 0.23.6 while retaining support for the older module layout. Offline regressions cover both layouts, and GitHub CI passed. |
@@ -15,7 +16,6 @@
 | **Under review** | **[Task-plan field contract · #3530](https://github.com/EKKOLearnAI/ekko-studio/pull/3530)**<br>I documented the canonical step shape and clarified missing-field diagnostics without changing accepted inputs. |
 | **Under review** | **[Device-manager exit · #3732](https://github.com/EKKOLearnAI/ekko-studio/pull/3732)**<br>I added a localized Close action and Escape dismissal to the native device manager. Headless checks cover the close path; macOS fullscreen and Spaces behavior remains unverified. |
 | **Merged** | **[Empty STT proxy results · #3753](https://github.com/EKKOLearnAI/ekko-studio/pull/3753)**<br>I kept successful empty OpenAI-compatible transcripts from becoming proxy errors, while retaining upstream and malformed-response failures. Real HTTP route tests use synthetic audio bytes and a mock upstream; voice configuration sync is unchanged. |
-| **Merged** | **[Consolidated chat system instructions · #3728](https://github.com/EKKOLearnAI/ekko-studio/pull/3728)**<br>I consolidated system instructions at the OpenAI chat request boundary, preserving instruction order and tool constraints for strict compatible backends. |
 | **Under review** | **[Named-profile model picker · #3343](https://github.com/EKKOLearnAI/ekko-studio/pull/3343)**<br>Show inherited root OAuth providers in named-profile model pickers without copying or refreshing credentials. |
 
 [All 2026 contributions and scope notes](ekko-studio/2026.md)
