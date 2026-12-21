@@ -36,6 +36,13 @@
   "EKKOLearnAI/ekko-studio": [
     {
       "status": "Merged",
+      "url": "https://github.com/EKKOLearnAI/ekko-studio/pull/4100",
+      "number": "4100",
+      "live_pr": true,
+      "sort_date": "2026-12-21T08:51:52Z"
+    },
+    {
+      "status": "Merged",
       "url": "https://github.com/EKKOLearnAI/ekko-studio/pull/4070",
       "number": "4070",
       "live_pr": true,
@@ -96,13 +103,6 @@
       "number": "3827",
       "live_pr": true,
       "sort_date": "2026-11-15T22:09:00Z"
-    },
-    {
-      "status": "Merged",
-      "url": "https://github.com/EKKOLearnAI/ekko-studio/pull/3753",
-      "number": "3753",
-      "live_pr": true,
-      "sort_date": "2026-11-10T12:29:48Z"
     },
     {
       "status": "Under review",
