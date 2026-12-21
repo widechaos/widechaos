@@ -4,6 +4,7 @@
 
 | Status | Contribution |
 | :--- | :--- |
+| **Merged** | **[Keep charts visible in spreadsheet PDF exports · #3289](https://github.com/genspark-ai/genoffice/pull/3289)**<br>I fixed clipping when a chart anchored to one cell extended beyond that cell. PDF exports now show the full chart frame. The original issue remains open for charts with uncached series values. |
 | **Merged** | **[Return merged templates over HTTP MCP · #3281](https://github.com/genspark-ai/genoffice/pull/3281)**<br>I made the template merge command return the generated file when no output path is supplied. The HTTP regression downloads the merged DOCX and verifies the substituted text. |
 | **Merged** | **[Restore the Docs commands table · #3261](https://github.com/genspark-ai/genoffice/pull/3261)**<br>I fixed the Docs command row so its full instructions render, moved the compare command to its own row, and removed excess table padding. |
 | **Merged** | **[Skip crashed renderers during idle tab checks · #3218](https://github.com/genspark-ai/genoffice/pull/3218)**<br>I made the idle sweep skip crashed tab renderers. Two regression cases cover a renderer that crashes before or during the unsaved-changes query. |
@@ -15,6 +16,5 @@
 | **Merged** | **[Tracked-deleted field instructions · #3070](https://github.com/genspark-ai/genoffice/pull/3070)**<br>I preserved deleted cross-reference, index, citation, and contents field instructions when saving an edited DOCX paragraph. Round-trip tests cover the four field types and the exact XML of an untouched paragraph. |
 | **Merged** | **[Default save directory fallback · #3046](https://github.com/genspark-ai/genoffice/pull/3046)**<br>I kept a configured save folder usable when Electron cannot resolve Documents. If the app needs a default folder and that lookup fails, it tries the GenOffice folder under the home directory. |
 | **Merged** | **[Reading position after saving · #3033](https://github.com/genspark-ai/genoffice/pull/3033)**<br>I removed the forced scroll to the caret when a manual save reloads a document. The regression tests also checked that the selection and formatting were preserved. |
-| **Merged** | **[Hyperlink frame and document location · #2982](https://github.com/genspark-ai/genoffice/pull/2982)**<br>I preserved imported hyperlink attributes through nearby text edits, including the editor save path and distinct adjacent links. Real DOCX round trips and editor regressions pass; native Word was not tested. |
 
 [All 2026 contributions and scope notes](genoffice/2026.md)
