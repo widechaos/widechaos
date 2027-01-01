@@ -1,7 +1,7 @@
 {
   "platform": "WeRead",
-  "checked_on": "2026-11-16",
-  "scope": "101 screenshot/API-evidenced historical medals: 36 API-source records and 65 owner-screenshot records, including earned Perfect reading week 45 of 2026. Original icon crops preserved; transparent derivatives remove only exterior backgrounds. This does not establish current full inventory or future weekly/monthly automatic coverage.",
+  "checked_on": "2027-01-01",
+  "scope": "102 historical earned medals: 36 API-source records and 66 owner-screenshot-evidenced records. The 200-books-finished achievement and 2027-01-01 award date are evidenced by the owner share screenshot; its unchanged official artwork was separately verified. This does not establish current full inventory or future weekly/monthly automatic coverage.",
   "wall_count_from_owner_screenshot": 94,
   "returned_count": 36,
   "image_source": "Official WeRead Android 10.2.2.10167650_0.apk: medals.hbc (medalsV4) and readChallenge.hbc (medalsV5)",
@@ -67,24 +67,25 @@
       "display_processing": "Exterior-connected background removed for screenshot crops; original medal artwork retained. All display assets centered to a 256px maximum extent on a transparent 320px canvas; original source preserved."
     },
     {
-      "id": "M5-0-100",
-      "type": 5,
-      "subtype": 0,
-      "level": 100,
+      "id": "screenshot-2027-books-finished-200",
       "name": "读完书籍",
       "title": "读完书籍",
-      "displayText": "读完 100 本书籍",
-      "atime": 1721960600,
-      "ctime": 1721816654,
-      "image_url": "https://weread-1258476243.file.myqcloud.com/app/assets/medalsV4/0_480_M5-0-100.png",
-      "asset_path": "assets/weread/M5-0-100.png",
-      "display_name_en": "100 books finished",
-      "owner_wall_position": {
-        "row": 13,
-        "column": 3
-      },
-      "display_asset_path": "assets/weread/display/M5-0-100.png",
-      "display_processing": "Exterior-connected background removed for screenshot crops; original medal artwork retained. All display assets centered to a 256px maximum extent on a transparent 320px canvas; original source preserved."
+      "displayText": "读完 200 本书籍",
+      "display_name_en": "200 books finished",
+      "asset_path": "assets/weread/M5-0-200.png",
+      "display_asset_path": "assets/weread/display/M5-0-200.png",
+      "image_url": "https://weread-1258476243.file.myqcloud.com/app/assets/medalsV4/0_480_M5-0-200.png",
+      "verified_on": "2027-01-01",
+      "awarded_on": "2027-01-01",
+      "verification_source": "Owner-supplied WeRead share screenshot explicitly states earned 200 books finished, with award date 2027/01/01; official CDN PNG independently checked HTTP200/PNG and matched to screenshot artwork.",
+      "source_kind": "owner_screenshot_with_official_artwork",
+      "source_sha256": "1bff88ef40b5d6469eb398e884401ba6a9a60080c65de223d11517ad0a96bfd0",
+      "artwork_sha256": "97601875e663348f4f34604894baf04b42cd70ea01a906f9871ba30edfb7f36a",
+      "official_artwork_resource": "M5-0-200",
+      "achievement_category": "books_finished",
+      "selection_replaces": "M5-0-100",
+      "identity_note": "Screenshot-local earned-record identifier. M5-0-200 identifies the verified official artwork resource only; no earned API record id, type/subtype, atime or ctime is asserted.",
+      "display_processing": "Original transparent official PNG cropped to alpha bounds, scaled to a 256px maximum extent and centered on a transparent 320px canvas. Original artwork preserved unchanged."
     },
     {
       "id": "M9-0-50",
@@ -2723,6 +2724,27 @@
       "display_asset_path": "assets/weread/display/screenshot-2026-perfect-week-45.png",
       "display_processing": "Exterior-connected navy background removed, with the convex rounded-hexagon contour restored to preserve the original dark rim. Original interior pixels retained; 0.5px exterior mask feather. Centered to 256px maximum extent on transparent 320px canvas; source crop preserved.",
       "qualification_text": "一周阅读7天，时长达10小时可得"
+    },
+    {
+      "id": "screenshot-2027-books-finished-200",
+      "name": "读完书籍",
+      "title": "读完书籍",
+      "displayText": "读完 200 本书籍",
+      "display_name_en": "200 books finished",
+      "asset_path": "assets/weread/M5-0-200.png",
+      "display_asset_path": "assets/weread/display/M5-0-200.png",
+      "image_url": "https://weread-1258476243.file.myqcloud.com/app/assets/medalsV4/0_480_M5-0-200.png",
+      "verified_on": "2027-01-01",
+      "awarded_on": "2027-01-01",
+      "verification_source": "Owner-supplied WeRead share screenshot explicitly states earned 200 books finished, with award date 2027/01/01; official CDN PNG independently checked HTTP200/PNG and matched to screenshot artwork.",
+      "source_kind": "owner_screenshot_with_official_artwork",
+      "source_sha256": "1bff88ef40b5d6469eb398e884401ba6a9a60080c65de223d11517ad0a96bfd0",
+      "artwork_sha256": "97601875e663348f4f34604894baf04b42cd70ea01a906f9871ba30edfb7f36a",
+      "official_artwork_resource": "M5-0-200",
+      "achievement_category": "books_finished",
+      "selection_replaces": "M5-0-100",
+      "identity_note": "Screenshot-local earned-record identifier. M5-0-200 identifies the verified official artwork resource only; no earned API record id, type/subtype, atime or ctime is asserted.",
+      "display_processing": "Original transparent official PNG cropped to alpha bounds, scaled to a 256px maximum extent and centered on a transparent 320px canvas. Original artwork preserved unchanged."
     }
   ],
   "display": {
@@ -2735,7 +2757,7 @@
     "wall_label": "More reading badges",
     "public_count": false
   },
-  "known_count": 101,
+  "known_count": 102,
   "selected_count": 14,
   "screenshot_evidence": {
     "sha256": "f7885e9d5ce2056869a434c70f1af8eff6780a432ba47b8a22a48a495b97ebd9",
@@ -2788,6 +2810,13 @@
       "badge_id": "screenshot-2026-perfect-week-45",
       "received_on": "2026-11-16",
       "privacy": "Only medal icon crop published; owner avatar/name and full share screenshot remain local."
+    },
+    {
+      "sha256": "1bff88ef40b5d6469eb398e884401ba6a9a60080c65de223d11517ad0a96bfd0",
+      "badge_id": "screenshot-2027-books-finished-200",
+      "received_on": "2027-01-01",
+      "awarded_on": "2027-01-01",
+      "privacy": "Only unchanged official medal artwork published; owner avatar/name and full share screenshot remain local."
     }
   ]
 }
