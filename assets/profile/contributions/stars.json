@@ -1,10 +1,10 @@
 {
-  "google/adk-python": 22900,
+  "google/adk-python": 22901,
   "dateutil/dateutil": 2651,
   "dograh-hq/dograh": 6503,
   "EKKOLearnAI/ekko-studio": 12199,
   "SYSTRAN/faster-whisper": 27994,
-  "genspark-ai/genoffice": 16394,
+  "genspark-ai/genoffice": 16395,
   "encode/httpx": 16266,
   "python-humanize/humanize": 780,
   "livekit/agents": 16147,
